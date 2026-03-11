@@ -1,0 +1,23 @@
+{
+  "name": "dev-assist-cli",
+  "version": "1.0.0",
+  "description": "Developer Assistant CLI Tool",
+  "main": "dist/index.js",
+  "bin": {
+    "dev-assist": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.11.19",
+    "typescript": "^5.3.3"
+  }
+}
